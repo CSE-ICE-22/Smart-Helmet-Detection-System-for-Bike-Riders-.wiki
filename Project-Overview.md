@@ -1,0 +1,14 @@
+### Project Overview
+The Smart Helmet Detection System is an innovative embedded solution designed to significantly enhance safety compliance among motorbike riders by ensuring the mandatory use of helmets. This system addresses a critical road safety issue: riders often neglect to wear helmets properly, increasing their risk of injury in accidents. By integrating intelligent sensing and control mechanisms, this project automates helmet usage enforcement, providing real-time monitoring and control to promote rider safety.
+
+At its core, the system continuously monitors two crucial helmet-related parameters: whether the helmet is worn and whether the buckle is securely fastened. These inputs are obtained via advanced sensor technologies embedded within the helmet module. This information is wirelessly communicated to the bike unit, which manages the ignition system and alert mechanisms.
+
+Before the ride begins, the system ensures rider compliance by disabling the bike’s ignition if the helmet is not worn or not properly buckled. This proactive lockout prevents unsafe riding practices from the start. Additionally, visual and audio alerts notify the rider of any helmet non-compliance before ignition is enabled.
+
+During the ride, the system remains vigilant. If the rider removes the helmet or unbuckles the strap mid-ride, a timed warning is issued, providing a grace period for the rider to restore compliance. If the issue is not corrected within this period, the bike automatically stops, enforcing safety without manual intervention.
+
+Furthermore, the system extends its functionality beyond the ride. After dismounting, if the rider forgets to remove the helmet, an audible alarm is activated to remind them to do so. This feature not only encourages proper helmet handling but also helps prevent misuse, such as robbers wearing the helmet continuously after riding the bike.
+
+The hardware architecture consists of dual microcontrollers—one embedded in the helmet and the other on the bike. The helmet unit uses sensors such as piezoelectric elements and bioelectric EMG or capacitive touch sensors for accurate helmet-wearing detection. Buckle status is monitored using piezo, magnet, or hall effect sensors. Communication between the helmet and bike modules is handled wirelessly via Bluetooth Low Energy (BLE), allowing seamless data exchange and control signaling.
+
+Overall, the Smart Helmet Detection System is a comprehensive, autonomous safety enforcement tool that leverages embedded systems and sensor technologies to reduce accident risks and promote responsible riding behavior. Its integration of ignition control, real-time alerts, and post-ride monitoring makes it a robust technological solution for enhancing road safety.
