@@ -1,4 +1,4 @@
-_**# Smart Helmet Detection System – Project Timeline**_
+# Smart Helmet Detection System – Project Timeline
 ## Week 1 – Research for Project Ideas
 >**Planned Activity:** Explore multiple IoT and embedded system project concepts related to safety and transportation.
 
